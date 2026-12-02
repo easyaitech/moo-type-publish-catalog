@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T12:04:30Z",
+  "updated_at": "2026-12-02T02:17:41Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 41,
-    "waiting_manual_publish": 41,
+    "total": 42,
+    "waiting_manual_publish": 42,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1438,6 +1438,34 @@
       "drive_cover": "https://drive.google.com/file/d/15JowwrSY_6Rw05YbB2Sqefe-ZcVjkXvb/view",
       "drive_cover_download": "https://drive.google.com/uc?id=15JowwrSY_6Rw05YbB2Sqefe-ZcVjkXvb&export=download",
       "drive_publish_copy": "https://drive.google.com/file/d/1vXCHGIfjj_HR_voVQyne4Ckmmzqc-lrg/view",
+      "subfolder_name": "星座-r0002",
+      "local_release": ""
+    },
+    {
+      "label": "星座",
+      "folder_title": "水象星座请拒绝虐恋",
+      "job_id": "job-18RbCyNVqkVWiUjSQwM0OG5koP4UJg",
+      "revision": "r0002",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "# Publish copy — tiktok_th\n\n**标题**：วันนี้ตัวติด พรุ่งนี้หายเงียบ — ราศีธาตุน้ำ\n\n**正文**：\nวันนี้คุยทุกเรื่อง พรุ่งนี้หายเงียบ…\nราศีธาตุน้ำแบบนี้ควรสนิทด้วยไหม คำตอบมักอยู่ที่หัวใจเขาตอนนี้\nคุณเจอแบบไหนบ่อยกว่า เล่าในคอมเมนต์หน่อย\n(เพื่อความบันเทิง ไม่ใช่หมอดู / ไม่ใช่คำทำนาย)\n\n**Hashtags**：#ราศีธาตุน้ำ #ราศี #ราศีไทย #ราศีในบ้านเรา #ความสัมพันธ์ #ความรัก\n\n> 中文：今天黏得要命、明天消失无踪——水象这样该不该深交？答案常在他此刻的感情状态。评论区说说你更常遇到哪种。娱乐向集体水象情景，非命运断言。tiktok_th only。源片中文标题「水象星座请拒绝虐恋」仅作归档工作名。\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "https://drive.google.com/drive/folders/18_RbCyNVqkVWiUjSQ-wM0OG5ko_P4UJg",
+      "drive_video": "https://drive.google.com/file/d/18whXTvzp71uvsVq18rToKy83HrPYe9MP/view",
+      "drive_video_download": "https://drive.google.com/uc?id=18whXTvzp71uvsVq18rToKy83HrPYe9MP&export=download",
+      "drive_cover": "https://drive.google.com/file/d/1qzdh84FmdDg9oPCX0wmSO4fxtI5-6Z0w/view",
+      "drive_cover_download": "https://drive.google.com/uc?id=1qzdh84FmdDg9oPCX0wmSO4fxtI5-6Z0w&export=download",
+      "drive_publish_copy": "https://drive.google.com/file/d/19rQyOFs-wwP1nOkcImP8duWnb9JkU5S6/view",
       "subfolder_name": "星座-r0002",
       "local_release": ""
     }
