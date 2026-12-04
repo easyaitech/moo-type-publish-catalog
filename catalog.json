@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T02:17:41Z",
+  "updated_at": "2026-12-04T07:38:25Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 42,
-    "waiting_manual_publish": 42,
+    "total": 43,
+    "waiting_manual_publish": 43,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1467,6 +1467,34 @@
       "drive_cover_download": "https://drive.google.com/uc?id=1qzdh84FmdDg9oPCX0wmSO4fxtI5-6Z0w&export=download",
       "drive_publish_copy": "https://drive.google.com/file/d/19rQyOFs-wwP1nOkcImP8duWnb9JkU5S6/view",
       "subfolder_name": "星座-r0002",
+      "local_release": ""
+    },
+    {
+      "label": "星座",
+      "folder_title": "水象星座最爽的一集",
+      "job_id": "job-1RcXJO0vJLS1FSqwMsmVCUTnE8DM2rXHs",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "# Publish copy — tiktok_th\n\n**标题**：ธาตุน้ำ อ่อนไหวหรืออ่านใจคน? ไม่เละก็ที่หนึ่ง\n\n**正文**：\nธาตุน้ำ ใครว่าแค่อ่อนไหว ที่จริงอ่านใจคนเก่งมาก\nบางช่วงปล่อยเละ บางช่วงลุยเอาที่หนึ่ง ธาตุน้ำเป็นสายไหนกัน\n(เพื่อความบันเทิง ไม่ใช่หมอดู / ไม่ใช่คำทำนาย)\n\n**Hashtags**：#ราศีธาตุน้ำ #ราศี #ราศีไทย #ราศีในบ้านเรา #ธาตุน้ำ\n\n> 中文：水象，谁说只是敏感？其实很会看人。有时摆烂，有时冲第一，你觉得水象是哪一派？娱乐向集体水象，非命运断言。tiktok_th only。源片中文标题「水象星座最爽的一集」仅作归档工作名。发布文案里的问句不是片尾口播 CTA；不含求关注/转发/品牌。\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "https://drive.google.com/drive/folders/1RcXJO0vJLS1FSqwMsmVCUTnE8DM2rXHs",
+      "drive_video": "https://drive.google.com/file/d/1Wiwilr3s_9y4rMFs63rhME1p2W5dnsZJ/view",
+      "drive_video_download": "https://drive.google.com/uc?id=1Wiwilr3s_9y4rMFs63rhME1p2W5dnsZJ&export=download",
+      "drive_cover": "https://drive.google.com/file/d/1nXlqK2KpkU_hIp_N-tQrOV2GefuNmj4q/view",
+      "drive_cover_download": "https://drive.google.com/uc?id=1nXlqK2KpkU_hIp_N-tQrOV2GefuNmj4q&export=download",
+      "drive_publish_copy": "https://drive.google.com/file/d/13JCfAlHvzfU1OMANDCIncVJ8t2U3NkgD/view",
+      "subfolder_name": "星座-r0001",
       "local_release": ""
     }
   ],
