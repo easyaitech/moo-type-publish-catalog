@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T07:38:25Z",
+  "updated_at": "2026-12-06T04:46:44Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 43,
-    "waiting_manual_publish": 43,
+    "total": 44,
+    "waiting_manual_publish": 44,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1494,6 +1494,34 @@
       "drive_cover": "https://drive.google.com/file/d/1nXlqK2KpkU_hIp_N-tQrOV2GefuNmj4q/view",
       "drive_cover_download": "https://drive.google.com/uc?id=1nXlqK2KpkU_hIp_N-tQrOV2GefuNmj4q&export=download",
       "drive_publish_copy": "https://drive.google.com/file/d/13JCfAlHvzfU1OMANDCIncVJ8t2U3NkgD/view",
+      "subfolder_name": "星座-r0001",
+      "local_release": ""
+    },
+    {
+      "label": "星座",
+      "folder_title": "十二星座系列",
+      "job_id": "job-1whtqMLGc7Bgumrcljw6iN543Sgkm0t",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "# Publish copy — tiktok_th\n\n**标题**：ปกติน่ารัก โกรธแล้วพีค! เดาสิ ราศีไหนพีคสุด\n\n**正文**：\nปกติน่ารัก แต่โกรธแล้วพีค! ตามสเกลขำๆ ตุลย์ สิงห์ และเบอร์หนึ่งที่ยังไม่บอก\nคุณเดาว่าเบอร์หนึ่งคือราศีไหน เล่าในคอมเมนต์ได้เลย\n(เพื่อความบันเทิง ไม่ใช่หมอดู / ไม่ใช่คำทำนาย)\n\n**Hashtags**：#ราศี #ราศีตุลย์ #ราศีสิงห์ #ราศีไทย #ราศีในบ้านเรา #ดวงสนุกๆ\n\n> 中文：平时可爱，一生气就爆表！按玩笑量表：天秤、狮子，还有没说名字的第一名。你猜第一名是哪个星座？评论区说说。娱乐向，非命运断言。评论问句只放发布文案，片内结尾无 CTA。tiktok_th only。\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "https://drive.google.com/drive/folders/1whtqM_LGc7Bgumrcljw6iN54_3Sgkm0t",
+      "drive_video": "https://drive.google.com/file/d/1oVRhsLrC4wLKjyLF8YWPfifQb4KF46x8/view",
+      "drive_video_download": "https://drive.google.com/uc?id=1oVRhsLrC4wLKjyLF8YWPfifQb4KF46x8&export=download",
+      "drive_cover": "https://drive.google.com/file/d/1MrhF1Xs2hs8MydSBfGvT13YhS1SGfptt/view",
+      "drive_cover_download": "https://drive.google.com/uc?id=1MrhF1Xs2hs8MydSBfGvT13YhS1SGfptt&export=download",
+      "drive_publish_copy": "https://drive.google.com/file/d/1uyj--3bx3jof46nyRyjSriGw_blpI-yX/view",
       "subfolder_name": "星座-r0001",
       "local_release": ""
     }
