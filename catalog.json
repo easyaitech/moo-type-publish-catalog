@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T04:46:44Z",
+  "updated_at": "2026-12-07T05:09:15Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 44,
-    "waiting_manual_publish": 44,
+    "total": 45,
+    "waiting_manual_publish": 45,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1523,6 +1523,34 @@
       "drive_cover_download": "https://drive.google.com/uc?id=1MrhF1Xs2hs8MydSBfGvT13YhS1SGfptt&export=download",
       "drive_publish_copy": "https://drive.google.com/file/d/1uyj--3bx3jof46nyRyjSriGw_blpI-yX/view",
       "subfolder_name": "星座-r0001",
+      "local_release": ""
+    },
+    {
+      "label": "ISFJ",
+      "folder_title": "ISFJ：我的理想呢，就是……",
+      "job_id": "job-18Ilmx4bJGFQ5BBOMY8ME3jf2SPRYBlZX",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "# Publish copy — tiktok_th\n\n**标题**：ISFJ ฝันแค่งานง่าย — เลิกงานมีเวลาตัวเอง\n\n**正文**：\nไอเอสเอฟเจ ฝันไม่ต้องยิ่งใหญ่ แค่งานง่ายๆ ทำแบบเดิมทุกวัน\nเลิกงานแล้วมีเวลาเป็นของตัวเองยาวๆ เงินเดือนให้มาบ้างก็พอ\nคุณเจอไอเอสเอฟเจแบบนี้ไหม เล่าในคอมเมนต์ได้เลย\n(เพื่อความบันเทิง ไม่ใช่การวินิจฉัย)\n\n**Hashtags**：#ISFJ #MBTI #ไอเอสเอฟเจ #บุคลิกภาพ #คนทั่วไป\n\n> 中文：ISFJ 的理想并不宏大，只是每天做简单、重复的工作；下班后有大段属于自己的时间，工资给一点就行。你身边有这样的 ISFJ 吗？评论区说说。娱乐向，非诊断。\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "https://drive.google.com/drive/folders/18Ilmx4bJGFQ5BBOMY8ME3jf2SPRYBlZX",
+      "drive_video": "https://drive.google.com/file/d/1wIEBxKwKinoV556YOWxG-Fx9NvGF9r7r/view",
+      "drive_video_download": "https://drive.google.com/uc?id=1wIEBxKwKinoV556YOWxG-Fx9NvGF9r7r&export=download",
+      "drive_cover": "https://drive.google.com/file/d/1OJmvLUPb-PPK_08dAXRAYnHlOvk4gjLk/view",
+      "drive_cover_download": "https://drive.google.com/uc?id=1OJmvLUPb-PPK_08dAXRAYnHlOvk4gjLk&export=download",
+      "drive_publish_copy": "https://drive.google.com/file/d/1vKUM03qaO0sxKZSJ6SSYP69U-MEVFKgi/view",
+      "subfolder_name": "ISFJ-r0001",
       "local_release": ""
     }
   ],
