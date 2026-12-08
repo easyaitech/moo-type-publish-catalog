@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:46:18Z",
+  "updated_at": "2026-12-08T07:34:35Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 46,
-    "waiting_manual_publish": 46,
+    "total": 47,
+    "waiting_manual_publish": 47,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1579,6 +1579,34 @@
       "drive_cover_download": "https://drive.google.com/uc?id=1P6AR_7klmg-kvlZRAXuBt9OKiHz5fLFy&export=download",
       "drive_publish_copy": "https://drive.google.com/file/d/1ayVkETfZdLGQ6fYSIStf_MWDR6BoxLHu/view",
       "subfolder_name": "ISFP-r0001",
+      "local_release": ""
+    },
+    {
+      "label": "MBTI",
+      "folder_title": "勇者恶龙",
+      "job_id": "job-zora1796610879t790829",
+      "revision": "full-leda-r02",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "ถ้ามังกรบุกหมู่บ้าน คนแต่ละแบบใน MBTI จะทำยังไงกันนะ?",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "https://drive.google.com/drive/folders/1qeRtWgLcZDZB6cig0ce6de8h65GlStVK",
+      "drive_video": "https://drive.google.com/file/d/16LgWktJLgFg7uLqmeogsXVt3fwt4IuR8/view",
+      "drive_video_download": "https://drive.google.com/uc?id=16LgWktJLgFg7uLqmeogsXVt3fwt4IuR8&export=download",
+      "drive_cover": "",
+      "drive_cover_download": "",
+      "drive_publish_copy": "",
+      "subfolder_name": "MBTI-full-leda-r02",
       "local_release": ""
     }
   ],
