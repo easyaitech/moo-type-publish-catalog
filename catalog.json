@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:09:15Z",
+  "updated_at": "2026-12-08T03:46:18Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 45,
-    "waiting_manual_publish": 45,
+    "total": 46,
+    "waiting_manual_publish": 46,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1551,6 +1551,34 @@
       "drive_cover_download": "https://drive.google.com/uc?id=1OJmvLUPb-PPK_08dAXRAYnHlOvk4gjLk&export=download",
       "drive_publish_copy": "https://drive.google.com/file/d/1vKUM03qaO0sxKZSJ6SSYP69U-MEVFKgi/view",
       "subfolder_name": "ISFJ-r0001",
+      "local_release": ""
+    },
+    {
+      "label": "ISFP",
+      "folder_title": "isfp很难搞定？",
+      "job_id": "job-1UBH7T4FMtkeE2TpBZNaqwsjiSO2sFuQ",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "# Publish copy — tiktok_th\n\n**标题**：เข้ากับ ISFP ไม่ได้? งั้นคุณมีครบทุกข้อ… เหรอ\n\n**正文**：\nเข้ากับ ISFP ไม่ได้? งั้นคุณต้องกล้า จริงใจ ใส่ใจ แล้วก็ใจดี…\nเอ่อ แต่ไม่เข้าข่ายสักข้อ 😏\nคุณว่าอันนี้แซวเล่น หรือโดนใจ เล่าในคอมเมนต์ได้เลย\n(เพื่อความบันเทิง ไม่ใช่การวินิจฉัย)\n\n**Hashtags**：#ISFP #MBTI #ไอเอสเอฟพี #บุคลิกภาพ #แซวเล่น\n\n> 中文：跟 ISFP 合不来？那你一定勇敢、真诚、体贴，还善良……呃，可一条都不沾边。你觉得这是玩笑还是戳中了？评论区说说。娱乐向反讽，非诊断。\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "https://drive.google.com/drive/folders/1UBH7T4F_MtkeE2TpBZNaqwsjiSO2sFuQ",
+      "drive_video": "https://drive.google.com/file/d/1rHYgkv-FH8dhYPvgpuUhjzol7dUO3FDc/view",
+      "drive_video_download": "https://drive.google.com/uc?id=1rHYgkv-FH8dhYPvgpuUhjzol7dUO3FDc&export=download",
+      "drive_cover": "https://drive.google.com/file/d/1P6AR_7klmg-kvlZRAXuBt9OKiHz5fLFy/view",
+      "drive_cover_download": "https://drive.google.com/uc?id=1P6AR_7klmg-kvlZRAXuBt9OKiHz5fLFy&export=download",
+      "drive_publish_copy": "https://drive.google.com/file/d/1ayVkETfZdLGQ6fYSIStf_MWDR6BoxLHu/view",
+      "subfolder_name": "ISFP-r0001",
       "local_release": ""
     }
   ],
