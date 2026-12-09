@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:34:35Z",
+  "updated_at": "2026-12-09T03:53:53Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 47,
-    "waiting_manual_publish": 47,
+    "total": 48,
+    "waiting_manual_publish": 48,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1607,6 +1607,34 @@
       "drive_cover_download": "",
       "drive_publish_copy": "",
       "subfolder_name": "MBTI-full-leda-r02",
+      "local_release": ""
+    },
+    {
+      "label": "ISFP",
+      "folder_title": "ISFP 独自在家",
+      "job_id": "job-zora1796711335t846289",
+      "revision": "fried-chicken-final",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "อยู่บ้านคนเดียว เบื่อเหรอ? โห จะเบื่อได้ไง! #ISFP #MBTI",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/isfp-home-7f2c90acfefd11a8.mp4",
+      "drive_video_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/isfp-home-7f2c90acfefd11a8.mp4",
+      "drive_cover": "",
+      "drive_cover_download": "",
+      "drive_publish_copy": "",
+      "subfolder_name": "ISFP-fried-chicken-final",
       "local_release": ""
     }
   ],
