@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T06:04:55Z",
+  "updated_at": "2026-12-10T03:47:19Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 49,
-    "waiting_manual_publish": 49,
+    "total": 50,
+    "waiting_manual_publish": 50,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1663,6 +1663,34 @@
       "drive_cover_download": "",
       "drive_publish_copy": "",
       "subfolder_name": "INFJ-r0002",
+      "local_release": ""
+    },
+    {
+      "label": "ISFP",
+      "folder_title": "ISFP为何平等的不联系任何人",
+      "job_id": "job-1vJkWPLzfEiTdkmHkdy32aeXj1gVE5Skp",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "# Publish copy — tiktok_th\n\n**标题**：ISFP ไม่ทักใครเลย? ไม่ได้เย็นชา แต่เก็บพลังไว้\n\n**正文**：\nไอเอสเอฟพี ไม่ทักใครเลย? ไม่ได้เย็นชา แต่กำลังเก็บพลังไว้\nเพื่อนที่ยังอยู่ มักเป็นคนทักมาก่อน และเลือกคนที่อยู่ด้วยแล้วสบาย\nคุณเป็นแบบนี้ไหม เล่าในคอมเมนต์ได้เลย\n(เพื่อความบันเทิง แนวโน้มบุคลิก ไม่ใช่ป้ายตายตัว / ไม่ใช่การวินิจฉัย)\n\n**Hashtags**：#ISFP #MBTI #ไอเอสเอฟพี #บุคลิกภาพ #introvert\n\n> 中文：ISFP 谁都不联系？不是冷漠，是在保存精力。留在身边的朋友多半先主动联系，选相处舒服的人。你也是这样吗？评论区说说。娱乐向，人格倾向而非固定标签，非诊断。\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "https://drive.google.com/drive/folders/1vJkWPLzfEiTdkmHkdy32aeXj1gVE5Skp",
+      "drive_video": "https://drive.google.com/file/d/1qQro_cT__6j67JHPADWSRwY9S7GXBLJW/view",
+      "drive_video_download": "https://drive.google.com/uc?id=1qQro_cT__6j67JHPADWSRwY9S7GXBLJW&export=download",
+      "drive_cover": "https://drive.google.com/file/d/1Le599nVAXN0h5p4CP-SewkVjvoNLAnqR/view",
+      "drive_cover_download": "https://drive.google.com/uc?id=1Le599nVAXN0h5p4CP-SewkVjvoNLAnqR&export=download",
+      "drive_publish_copy": "https://drive.google.com/file/d/1DZLfI0Dn1lu2eqWcFRUW2wbEpVlqJuCc/view",
+      "subfolder_name": "ISFP-r0001",
       "local_release": ""
     }
   ],
