@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:47:19Z",
+  "updated_at": "2026-12-10T04:39:03Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 50,
-    "waiting_manual_publish": 50,
+    "total": 51,
+    "waiting_manual_publish": 51,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1691,6 +1691,34 @@
       "drive_cover_download": "https://drive.google.com/uc?id=1Le599nVAXN0h5p4CP-SewkVjvoNLAnqR&export=download",
       "drive_publish_copy": "https://drive.google.com/file/d/1DZLfI0Dn1lu2eqWcFRUW2wbEpVlqJuCc/view",
       "subfolder_name": "ISFP-r0001",
+      "local_release": ""
+    },
+    {
+      "label": "ENFP",
+      "folder_title": "ENFP，你中了几条？",
+      "job_id": "job-zora1796783869t383049",
+      "revision": "r0002",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "ENFP ตรงกี่ข้อ? #ENFP #MBTI",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/enfp-r0002-af1a3eab79655cc9.mp4",
+      "drive_video_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/enfp-r0002-af1a3eab79655cc9.mp4",
+      "drive_cover": "",
+      "drive_cover_download": "",
+      "drive_publish_copy": "",
+      "subfolder_name": "ENFP-r0002",
       "local_release": ""
     }
   ],
