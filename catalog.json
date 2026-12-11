@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T04:39:03Z",
+  "updated_at": "2026-12-11T01:24:09Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 51,
-    "waiting_manual_publish": 51,
+    "total": 52,
+    "waiting_manual_publish": 52,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1719,6 +1719,34 @@
       "drive_cover_download": "",
       "drive_publish_copy": "",
       "subfolder_name": "ENFP-r0002",
+      "local_release": ""
+    },
+    {
+      "label": "ISFP",
+      "folder_title": "ISFP的男生是什么样的？",
+      "job_id": "job-1tjCyZ01ebY0pufGd8Ydui5TCvHKDoG1A",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "# Publish copy — tiktok_th\n\n**标题**：ISFP ผู้ชาย ยอม แต่มีเส้น — อยู่ด้วยไม่ยาก\n\n**正文**：\nไอเอสเอฟพี ยอม แต่มีเส้น\nรักแล้วมักให้หมดใจ เข้าใจทุกคน แต่บางทีเก็บความน้อยใจไว้เอง\nอยู่ด้วยไม่ยาก แค่จริงใจ แล้วให้ความปลอดภัย\nเคยเจอไอเอสเอฟพีแบบนี้ไหม เล่าในคอมเมนต์ได้เลย\n(เพื่อความบันเทิง แนวโน้มบุคลิก ไม่ใช่ป้ายตายตัว / ไม่ใช่การวินิจฉัย)\n\n**Hashtags**：#ISFP #MBTI #ไอเอสเอฟพี #บุคลิกภาพ #ความรัก\n\n> 中文：ISFP 会让，但有底线。爱上了往往掏心掏肺，体谅所有人，却有时把委屈留给自己。相处不难，真心对待，多给安全感。你遇到过这样的 ISFP 吗？评论区说说。娱乐向，倾向而非标签，非诊断。\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "https://drive.google.com/drive/folders/1tjCyZ01ebY0pufGd8Ydui5TCvHKDoG1A",
+      "drive_video": "https://drive.google.com/file/d/1zPVdp2UWnPGIVCTiYZMuVLFky2sAaOxz/view",
+      "drive_video_download": "https://drive.google.com/uc?id=1zPVdp2UWnPGIVCTiYZMuVLFky2sAaOxz&export=download",
+      "drive_cover": "https://drive.google.com/file/d/1M7lwcG1Y9XRfCufhjKy51tmXTq9pPqk0/view",
+      "drive_cover_download": "https://drive.google.com/uc?id=1M7lwcG1Y9XRfCufhjKy51tmXTq9pPqk0&export=download",
+      "drive_publish_copy": "https://drive.google.com/file/d/1rKLMxYFlQqKfsxgJRuhhycGl7Pkoe-c2/view",
+      "subfolder_name": "ISFP-r0001",
       "local_release": ""
     }
   ],
