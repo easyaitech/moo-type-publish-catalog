@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T01:24:09Z",
+  "updated_at": "2026-12-12T10:21:44Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 52,
-    "waiting_manual_publish": 52,
+    "total": 53,
+    "waiting_manual_publish": 53,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1747,6 +1747,34 @@
       "drive_cover_download": "https://drive.google.com/uc?id=1M7lwcG1Y9XRfCufhjKy51tmXTq9pPqk0&export=download",
       "drive_publish_copy": "https://drive.google.com/file/d/1rKLMxYFlQqKfsxgJRuhhycGl7Pkoe-c2/view",
       "subfolder_name": "ISFP-r0001",
+      "local_release": ""
+    },
+    {
+      "label": "INFJ",
+      "folder_title": "INFJ 的高质量周末",
+      "job_id": "job-zora1796963426t657039",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "สุดสัปดาห์คุณภาพของ INFJ เป็นยังไง มาดูกัน",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/infj-weekend-ed73d726/infj-weekend-ed73d726.mp4",
+      "drive_video_download": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/infj-weekend-ed73d726/infj-weekend-ed73d726.mp4",
+      "drive_cover": "",
+      "drive_cover_download": "",
+      "drive_publish_copy": "",
+      "subfolder_name": "INFJ-r0001",
       "local_release": ""
     }
   ],
