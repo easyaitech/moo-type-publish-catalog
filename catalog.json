@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T10:21:44Z",
+  "updated_at": "2026-12-13T06:14:10Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 53,
-    "waiting_manual_publish": 53,
+    "total": 54,
+    "waiting_manual_publish": 54,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1775,6 +1775,34 @@
       "drive_cover_download": "",
       "drive_publish_copy": "",
       "subfolder_name": "INFJ-r0001",
+      "local_release": ""
+    },
+    {
+      "label": "小说",
+      "folder_title": "写小说要怎么写",
+      "job_id": "job-zora1797036009t167319",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "เขียนนิยายยังไง\nขีดชื่อคนไม่อยากตายทิ้ง",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/novel-write-fa4a5e28/novel-write-fa4a5e28.mp4",
+      "drive_video_download": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/novel-write-fa4a5e28/novel-write-fa4a5e28.mp4",
+      "drive_cover": "",
+      "drive_cover_download": "",
+      "drive_publish_copy": "",
+      "subfolder_name": "小说-r0001",
       "local_release": ""
     }
   ],
