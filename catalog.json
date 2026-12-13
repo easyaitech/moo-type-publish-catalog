@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:14:10Z",
+  "updated_at": "2026-12-13T13:47:35Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 54,
-    "waiting_manual_publish": 54,
+    "total": 55,
+    "waiting_manual_publish": 55,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1803,6 +1803,34 @@
       "drive_cover_download": "",
       "drive_publish_copy": "",
       "subfolder_name": "小说-r0001",
+      "local_release": ""
+    },
+    {
+      "label": "16型",
+      "folder_title": "16型人格单纯好骗排行榜",
+      "job_id": "job-zora1797142622t415759",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "16 แบบ MBTI\nใครเชื่อคนง่ายที่สุด\nISFP ที่หนึ่ง เห็นด้วยมั้ย\n\nMusic: Local Forecast by Kevin MacLeod (incompetech.com), CC BY 4.0\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/gullible-rank-e1f5a6d7/gullible-rank.mp4",
+      "drive_video_download": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/gullible-rank-e1f5a6d7/gullible-rank.mp4",
+      "drive_cover": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/gullible-rank-e1f5a6d7/gullible-rank-cover.jpg",
+      "drive_cover_download": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/gullible-rank-e1f5a6d7/gullible-rank-cover.jpg",
+      "drive_publish_copy": "",
+      "subfolder_name": "16型-r0001",
       "local_release": ""
     }
   ],
