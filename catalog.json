@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T03:25:59Z",
+  "updated_at": "2026-12-15T04:40:00Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 55,
-    "waiting_manual_publish": 55,
+    "total": 56,
+    "waiting_manual_publish": 56,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1831,6 +1831,34 @@
       "drive_cover_download": "https://drive.google.com/uc?id=1MrhF1Xs2hs8MydSBfGvT13YhS1SGfptt&export=download",
       "drive_publish_copy": "https://drive.google.com/file/d/1uyj--3bx3jof46nyRyjSriGw_blpI-yX/view",
       "subfolder_name": "星座-r0002",
+      "local_release": ""
+    },
+    {
+      "label": "显眼包",
+      "folder_title": "恋爱显眼包",
+      "job_id": "job-zora1797224024t351659",
+      "revision": "r0002",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "เพิ่งรู้จัก ก็ยื่นโฉนดให้แล้ว\nหึงจัดจนไฟลุก\nเข้าห้องน้ำ ก็ขอตามไปด้วย\nขอโทษคำเดียว ยกโทษให้ทั้งบ้าน",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/xianyanbao-3fbe1a14/xianyanbao.mp4",
+      "drive_video_download": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/xianyanbao-3fbe1a14/xianyanbao.mp4",
+      "drive_cover": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/xianyanbao-3fbe1a14/xianyanbao-cover.jpg",
+      "drive_cover_download": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/xianyanbao-3fbe1a14/xianyanbao-cover.jpg",
+      "drive_publish_copy": "",
+      "subfolder_name": "显眼包-r0002",
       "local_release": ""
     }
   ],
