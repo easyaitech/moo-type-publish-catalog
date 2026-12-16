@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:02:42Z",
+  "updated_at": "2026-12-16T11:14:22Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 57,
-    "waiting_manual_publish": 57,
+    "total": 58,
+    "waiting_manual_publish": 58,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1887,6 +1887,34 @@
       "drive_cover_download": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/infj-anshuang-dc249779/infj-anshuang-cover.jpg",
       "drive_publish_copy": "",
       "subfolder_name": "INFJ-r0002",
+      "local_release": ""
+    },
+    {
+      "label": "ISFP",
+      "folder_title": "听话的代价",
+      "job_id": "job-zora1797389250t011319",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "ISFP ตอนเด็กเชื่อฟัง แล้วโตมาล่ะ?\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/isfp-tinghua-69197af6/isfp-tinghua.mp4",
+      "drive_video_download": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/isfp-tinghua-69197af6/isfp-tinghua.mp4",
+      "drive_cover": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/isfp-tinghua-69197af6/isfp-tinghua-cover.jpg",
+      "drive_cover_download": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/isfp-tinghua-69197af6/isfp-tinghua-cover.jpg",
+      "drive_publish_copy": "",
+      "subfolder_name": "ISFP-r0001",
       "local_release": ""
     }
   ],
