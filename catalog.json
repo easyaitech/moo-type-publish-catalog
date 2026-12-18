@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:41:14Z",
+  "updated_at": "2026-12-18T07:01:49Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 59,
-    "waiting_manual_publish": 59,
+    "total": 60,
+    "waiting_manual_publish": 60,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1941,6 +1941,34 @@
       "drive_video_download": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/enfp-sanfenzhong-d83bda08/enfp-sanfenzhong.mp4",
       "drive_cover": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/enfp-sanfenzhong-d83bda08/enfp-sanfenzhong-cover.png",
       "drive_cover_download": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/enfp-sanfenzhong-d83bda08/enfp-sanfenzhong-cover.png",
+      "drive_publish_copy": "",
+      "subfolder_name": "ENFP-r0002",
+      "local_release": ""
+    },
+    {
+      "label": "ENFP",
+      "folder_title": "ENFP 的十大标志性动作",
+      "job_id": "job-zora1797509480t118569",
+      "revision": "r0002",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "ENFP 10 ท่าประจำตัว\nคุณทำกี่ข้อ?\nเลื่อนดูทีละท่า แล้วคอมเมนต์เลขที่ตรงกับตัวเอง\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "https://github.com/easyaitech/moo-type-publish-catalog/releases/tag/enfp-10-poses-338d1b1d",
+      "drive_video": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/enfp-10-poses-338d1b1d/enfp-10-poses.zip",
+      "drive_video_download": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/enfp-10-poses-338d1b1d/enfp-10-poses.zip",
+      "drive_cover": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/enfp-10-poses-338d1b1d/00-cover.png",
+      "drive_cover_download": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/enfp-10-poses-338d1b1d/00-cover.png",
       "drive_publish_copy": "",
       "subfolder_name": "ENFP-r0002",
       "local_release": ""
