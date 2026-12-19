@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:01:49Z",
+  "updated_at": "2026-12-19T14:12:44Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 60,
-    "waiting_manual_publish": 60,
+    "total": 61,
+    "waiting_manual_publish": 61,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1971,6 +1971,34 @@
       "drive_cover_download": "https://github.com/easyaitech/moo-type-publish-catalog/releases/download/enfp-10-poses-338d1b1d/00-cover.png",
       "drive_publish_copy": "",
       "subfolder_name": "ENFP-r0002",
+      "local_release": ""
+    },
+    {
+      "label": "恋爱",
+      "folder_title": "和他们恋爱",
+      "job_id": "job-zora1797600812t235249",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "คบพวกนี้ มักได้แฟนแบบพ่อ\nคบพวกนี้ มักได้แฟนแบบแม่\nคบพวกนี้ มักได้แฟนน่ากอด\nสองคนนี้คนละโลก คนหนึ่งเหมือนเครื่อง อีกคนจุดติดง่าย\n#MBTI #ความรัก\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/he-tamen-lianai-25e3744ce0aebd92.mp4",
+      "drive_video_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/he-tamen-lianai-25e3744ce0aebd92.mp4",
+      "drive_cover": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/he-tamen-lianai-eaacaa414c229bad.jpg",
+      "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/he-tamen-lianai-eaacaa414c229bad.jpg",
+      "drive_publish_copy": "",
+      "subfolder_name": "恋爱-r0001",
       "local_release": ""
     }
   ],
