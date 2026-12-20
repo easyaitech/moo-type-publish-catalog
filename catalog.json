@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:12:44Z",
+  "updated_at": "2026-12-20T13:55:57Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 61,
-    "waiting_manual_publish": 61,
+    "total": 62,
+    "waiting_manual_publish": 62,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -1999,6 +1999,34 @@
       "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/he-tamen-lianai-eaacaa414c229bad.jpg",
       "drive_publish_copy": "",
       "subfolder_name": "恋爱-r0001",
+      "local_release": ""
+    },
+    {
+      "label": "交朋友",
+      "folder_title": "交朋友就得交嘴毒的",
+      "job_id": "job-zora1797681279t322619",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "คบเพื่อนทั้งที ต้องคบคนปากแซ่บ!\nฟ้าถล่ม เขาก็ค้ำไว้ แล้วยังด่าต่อ!\nแค่เป็นพวงกุญแจก็พอ!\nคอยเชียร์อยู่ข้าง ๆ ว่า…\nใช่! ใช่!\n#MBTI #มิตรภาพ\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/jiao-pengyou-zuidu-2bccd881018020b1.mp4",
+      "drive_video_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/jiao-pengyou-zuidu-2bccd881018020b1.mp4",
+      "drive_cover": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/jiao-pengyou-zuidu-ea1be71c32328203.jpg",
+      "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/jiao-pengyou-zuidu-ea1be71c32328203.jpg",
+      "drive_publish_copy": "",
+      "subfolder_name": "交朋友-r0001",
       "local_release": ""
     }
   ],
