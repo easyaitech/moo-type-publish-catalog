@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:55:57Z",
+  "updated_at": "2026-12-22T09:48:43Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 62,
-    "waiting_manual_publish": 62,
+    "total": 63,
+    "waiting_manual_publish": 63,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -2027,6 +2027,34 @@
       "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/jiao-pengyou-zuidu-ea1be71c32328203.jpg",
       "drive_publish_copy": "",
       "subfolder_name": "交朋友-r0001",
+      "local_release": ""
+    },
+    {
+      "label": "ISFP",
+      "folder_title": "当 ISFP 想存钱时",
+      "job_id": "job-zora1797856035t237969",
+      "revision": "r0004",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "เมื่อ ISFP อยากเก็บเงิน be like\nมื้อเช้า 15 บาท\nมื้อกลางวัน 30 บาท\nมื้อเย็น 0 บาท\nช้อปออนไลน์แหลกตอนดึก 2,990 บาท\n#MBTI #ISFP\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/dang-isfp-xiang-cunqian-50784e8993ada809.mp4",
+      "drive_video_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/dang-isfp-xiang-cunqian-50784e8993ada809.mp4",
+      "drive_cover": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/dang-isfp-xiang-cunqian-718bfb3d6a05aa2b.jpg",
+      "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/dang-isfp-xiang-cunqian-718bfb3d6a05aa2b.jpg",
+      "drive_publish_copy": "",
+      "subfolder_name": "ISFP-r0004",
       "local_release": ""
     }
   ],
