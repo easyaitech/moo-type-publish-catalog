@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:48:43Z",
+  "updated_at": "2026-12-23T08:09:57Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 63,
-    "waiting_manual_publish": 63,
+    "total": 64,
+    "waiting_manual_publish": 64,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -2055,6 +2055,34 @@
       "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/dang-isfp-xiang-cunqian-718bfb3d6a05aa2b.jpg",
       "drive_publish_copy": "",
       "subfolder_name": "ISFP-r0004",
+      "local_release": ""
+    },
+    {
+      "label": "INTJ×INFJ",
+      "folder_title": "INTJ × INFJ 圣诞节特别篇",
+      "job_id": "job-zora1798003166t385299",
+      "revision": "r0002",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "คริสต์มาสนี้\nอยากได้อะไร?\n#MBTI #INTJ #INFJ\n\nเพลง: \"Jingle Bells\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/intj-infj-shengdanjie-3d48a726bc630ec2.mp4",
+      "drive_video_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/intj-infj-shengdanjie-3d48a726bc630ec2.mp4",
+      "drive_cover": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/intj-infj-shengdanjie-350e779ad084599c.jpg",
+      "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/intj-infj-shengdanjie-350e779ad084599c.jpg",
+      "drive_publish_copy": "",
+      "subfolder_name": "INTJ×INFJ-r0002",
       "local_release": ""
     }
   ],
