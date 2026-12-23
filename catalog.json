@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:09:57Z",
+  "updated_at": "2026-12-23T08:41:03Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 64,
-    "waiting_manual_publish": 64,
+    "total": 65,
+    "waiting_manual_publish": 65,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -2083,6 +2083,34 @@
       "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/intj-infj-shengdanjie-350e779ad084599c.jpg",
       "drive_publish_copy": "",
       "subfolder_name": "INTJ×INFJ-r0002",
+      "local_release": ""
+    },
+    {
+      "label": "INFJ",
+      "folder_title": "INFJ 绿老头圣诞树",
+      "job_id": "job-zora1798010343t878419",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "Merry Christmas\nINFJ\n#MBTI #INFJ\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-lvlaotou-shengdanshu-0a27245b5b25e103.mp4",
+      "drive_video_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-lvlaotou-shengdanshu-0a27245b5b25e103.mp4",
+      "drive_cover": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-lvlaotou-shengdanshu-7e7033364ef7d069.jpg",
+      "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-lvlaotou-shengdanshu-7e7033364ef7d069.jpg",
+      "drive_publish_copy": "",
+      "subfolder_name": "INFJ-r0001",
       "local_release": ""
     }
   ],
