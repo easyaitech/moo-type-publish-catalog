@@ -175,6 +175,10 @@ test("worker-dependent summary numbers and filters are not shown as final when u
     filterChips({ total: 15, waiting_manual_publish: 8, published_with_link: 7 }, true).map((chip) => chip.label),
     ["全部 15", "待发布 8", "已发布 7"],
   );
+  assert.equal(
+    filterChips({ total: 15, listed_total: 9, waiting_manual_publish: 2, published_with_link: 7 }, true)[0].label,
+    "全部 9",
+  );
 });
 
 test("card badge, metrics, and the submit form follow the sync state", () => {
