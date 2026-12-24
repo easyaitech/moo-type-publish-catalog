@@ -17,6 +17,7 @@ import {
   summaryCells,
   syncAlertModel,
 } from "./sync-status.js";
+import { boardSummary, holdNotice, listedVideos } from "./publish-hold.js";
 
 const TOKEN_KEY = "moo-friend-token";
 
@@ -150,7 +151,7 @@ function searchHay(video) {
 
 function visibleVideos(videos) {
   const query = state.query.trim().toLowerCase();
-  return videos.filter((video) => {
+  return listedVideos(videos).filter((video) => {
     const published = Boolean(video.publish_link);
     if (state.filter === "waiting" && published) return false;
     if (state.filter === "published" && !published) return false;
@@ -251,6 +252,14 @@ function renderBanner() {
     body.append(el("p", "api-status", "回填在线。口令填一次就留在这台浏览器里，提交后不用改别的。"));
   }
   note.append(body);
+}
+
+function renderHoldNotice(videos) {
+  const text = holdNotice(videos);
+  if (!text) return;
+  const note = $("#banner");
+  const line = el("p", "hold-note", text);
+  note.append(line);
 }
 
 function renderFilters(summary) {
@@ -791,12 +800,14 @@ function renderToast() {
 
 function render() {
   if (!state.catalog) return;
-  const summary = summarize(mergedVideos());
+  const videos = mergedVideos();
+  const summary = boardSummary(videos, summarize);
   state.summary = summary;
   $("#subtitle").textContent = state.catalog.updated_at ? `目录 ${catalogTime(state.catalog.updated_at)}` : "";
   renderSyncAlert();
   renderSummary(summary);
   renderBanner();
+  renderHoldNotice(videos);
   renderFilters(summary);
   renderToast();
   renderList();

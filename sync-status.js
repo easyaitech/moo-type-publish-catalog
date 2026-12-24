@@ -135,7 +135,7 @@ export function summaryCells(summary, synced, formatNum) {
 
 export function filterChips(summary, synced) {
   return [
-    { id: "all", label: `全部 ${summary.total}`, unsynced: false },
+    { id: "all", label: `全部 ${summary.listed_total ?? summary.total}`, unsynced: false },
     {
       id: "waiting",
       label: synced ? `待发布 ${summary.waiting_manual_publish}` : "待发布 未同步",
