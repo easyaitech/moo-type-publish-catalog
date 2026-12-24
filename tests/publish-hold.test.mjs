@@ -101,11 +101,32 @@ test("after both Christmas cuts are published, the rest of the waiting list come
   assert.equal(summary.published_with_link, 3);
 });
 
+test("without synchronized publish links, the hold stays off so copy and downloads remain reachable", () => {
+  const catalogOnly = [
+    { ...alreadyPublished, stage: "WAITING_MANUAL_PUBLISH", publish_link: "" },
+    otherWaiting,
+    christmasA,
+    christmasB,
+  ];
+  const unsynced = { synced: false };
+  assert.equal(christmasHoldActive(catalogOnly, unsynced), false);
+  assert.equal(holdNotice(catalogOnly, unsynced), "");
+  assert.equal(isHeldBack(otherWaiting, catalogOnly, unsynced), false);
+  assert.deepEqual(
+    listedVideos(catalogOnly, unsynced).map((video) => video.job_id),
+    catalogOnly.map((video) => video.job_id),
+  );
+  const summary = boardSummary(catalogOnly, summarize, unsynced);
+  assert.equal(summary.listed_total, 4);
+  assert.equal(summary.waiting_manual_publish, 4);
+});
+
 test("the page uses the hold for the list, waiting count, and a short notice", () => {
   const app = readFileSync(new URL("../app.js", import.meta.url), "utf8");
   const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
   assert.match(app, /listedVideos/);
   assert.match(app, /boardSummary/);
   assert.match(app, /holdNotice/);
-  assert.match(html, /app\.js\?v=20261224a/);
+  assert.match(app, /synced: state\.apiOk/);
+  assert.match(html, /app\.js\?v=20261224b/);
 });

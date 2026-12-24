@@ -24,8 +24,13 @@ function isWaiting(video) {
   return !isPublished(video) && (video?.stage || "WAITING_MANUAL_PUBLISH") === "WAITING_MANUAL_PUBLISH";
 }
 
+function publicationSynced(options) {
+  return options?.synced !== false;
+}
+
 /** True while at least one Christmas cut is still on the board and unpublished. */
-export function christmasHoldActive(videos) {
+export function christmasHoldActive(videos, options) {
+  if (!publicationSynced(options)) return false;
   const list = Array.isArray(videos) ? videos : [];
   const byId = new Map(list.map((video) => [jobId(video), video]));
   return CHRISTMAS_HOLD_JOB_IDS.some((id) => {
@@ -35,29 +40,30 @@ export function christmasHoldActive(videos) {
 }
 
 /** Unpublished items that are not one of the two Christmas cuts. */
-export function isHeldBack(video, videos) {
-  if (!christmasHoldActive(videos)) return false;
+export function isHeldBack(video, videos, options) {
+  if (!christmasHoldActive(videos, options)) return false;
   if (isPublished(video)) return false;
   return !CHRISTMAS_HOLD_JOB_IDS.includes(jobId(video));
 }
 
-export function listedVideos(videos) {
+export function listedVideos(videos, options) {
   const list = Array.isArray(videos) ? videos : [];
-  return list.filter((video) => !isHeldBack(video, list));
+  return list.filter((video) => !isHeldBack(video, list, options));
 }
 
-export function holdNotice(videos) {
-  return christmasHoldActive(videos) ? CHRISTMAS_HOLD_NOTICE : "";
+export function holdNotice(videos, options) {
+  return christmasHoldActive(videos, options) ? CHRISTMAS_HOLD_NOTICE : "";
 }
 
 /**
  * Counts the friend should see while the hold is on.
  * Catalog size stays the real total; waiting and "全部" follow the visible list.
+ * Without synchronized publish links, keep the full catalog so copy and downloads stay reachable.
  */
-export function boardSummary(videos, summarize) {
+export function boardSummary(videos, summarize, options) {
   const list = Array.isArray(videos) ? videos : [];
   const full = summarize(list);
-  const listed = listedVideos(list);
+  const listed = listedVideos(list, options);
   return {
     ...full,
     listed_total: listed.length,

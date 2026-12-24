@@ -149,9 +149,13 @@ function searchHay(video) {
     .toLowerCase();
 }
 
+function holdOptions() {
+  return { synced: state.apiOk };
+}
+
 function visibleVideos(videos) {
   const query = state.query.trim().toLowerCase();
-  return listedVideos(videos).filter((video) => {
+  return listedVideos(videos, holdOptions()).filter((video) => {
     const published = Boolean(video.publish_link);
     if (state.filter === "waiting" && published) return false;
     if (state.filter === "published" && !published) return false;
@@ -255,7 +259,7 @@ function renderBanner() {
 }
 
 function renderHoldNotice(videos) {
-  const text = holdNotice(videos);
+  const text = holdNotice(videos, holdOptions());
   if (!text) return;
   const note = $("#banner");
   const line = el("p", "hold-note", text);
@@ -801,7 +805,7 @@ function renderToast() {
 function render() {
   if (!state.catalog) return;
   const videos = mergedVideos();
-  const summary = boardSummary(videos, summarize);
+  const summary = boardSummary(videos, summarize, holdOptions());
   state.summary = summary;
   $("#subtitle").textContent = state.catalog.updated_at ? `目录 ${catalogTime(state.catalog.updated_at)}` : "";
   renderSyncAlert();
