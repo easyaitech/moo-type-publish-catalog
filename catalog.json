@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:41:03Z",
+  "updated_at": "2026-12-28T10:27:44Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 65,
-    "waiting_manual_publish": 65,
+    "total": 66,
+    "waiting_manual_publish": 66,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -2111,6 +2111,34 @@
       "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-lvlaotou-shengdanshu-7e7033364ef7d069.jpg",
       "drive_publish_copy": "",
       "subfolder_name": "INFJ-r0001",
+      "local_release": ""
+    },
+    {
+      "label": "ISFP",
+      "folder_title": "ISFP 人生格言：人懒一点，麻烦就少一点",
+      "job_id": "job-zora1798337291t968999",
+      "revision": "r0002",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "ISFP ขี้เกียจนิด เรื่องก็น้อยลง\nอ๋อ ที่ร้านเราไม่มีแอร์เลยค่ะ\nแค่ตอบตามน้ำ\n#MBTI #ISFP\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/isfp-rensheng-geyan-27acd98ecfed9702.mp4",
+      "drive_video_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/isfp-rensheng-geyan-27acd98ecfed9702.mp4",
+      "drive_cover": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/isfp-rensheng-geyan-4c90fba6c289bb61.jpg",
+      "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/isfp-rensheng-geyan-4c90fba6c289bb61.jpg",
+      "drive_publish_copy": "",
+      "subfolder_name": "ISFP-r0002",
       "local_release": ""
     }
   ],
