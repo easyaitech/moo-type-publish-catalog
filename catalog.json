@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:52:00Z",
+  "updated_at": "2026-12-28T12:37:21Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 67,
-    "waiting_manual_publish": 67,
+    "total": 68,
+    "waiting_manual_publish": 68,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -2165,6 +2165,34 @@
       "drive_video_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-tham-ngan-baan-541af29f9c67480c.mp4",
       "drive_cover": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-tham-ngan-baan-80553328f43af49e.jpg",
       "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-tham-ngan-baan-80553328f43af49e.jpg",
+      "drive_publish_copy": "",
+      "subfolder_name": "INFJ-r0001",
+      "local_release": ""
+    },
+    {
+      "label": "INFJ",
+      "folder_title": "เมื่อ INFJ ขำจนหายใจไม่ทัน แต่ ENFP ยังยิงมุกไม่หยุด",
+      "job_id": "job-zora1798460729t433739",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "INFJ: ขำจนหายใจไม่ทันแล้ว แต่ ENFP ยังไม่ยอมหยุด ยังยิงมุกต่ออีก 😂\n#MBTI #INFJ #ENFP #ขำจนหายใจไม่ทัน #ยิงมุกไม่หยุด #MBTIไทย\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-enfp-kham-chon-haijai-mai-than-b55393d233d19837.mp4",
+      "drive_video_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-enfp-kham-chon-haijai-mai-than-b55393d233d19837.mp4",
+      "drive_cover": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-enfp-kham-chon-haijai-mai-than-8d22fa5e778e34e5.jpg",
+      "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-enfp-kham-chon-haijai-mai-than-8d22fa5e778e34e5.jpg",
       "drive_publish_copy": "",
       "subfolder_name": "INFJ-r0001",
       "local_release": ""
