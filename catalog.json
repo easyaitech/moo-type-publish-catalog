@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:04:42Z",
+  "updated_at": "2026-12-30T11:38:53Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 69,
-    "waiting_manual_publish": 69,
+    "total": 70,
+    "waiting_manual_publish": 70,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -2223,6 +2223,34 @@
       "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/entp-infj-abstract-dance-cbd43a983f5d9a3c.jpg",
       "drive_publish_copy": "",
       "subfolder_name": "ENTP-r0001",
+      "local_release": ""
+    },
+    {
+      "label": "INFJ",
+      "folder_title": "เมื่อ INFJ ไม่หันหลัง ENTP ก็แอบบ้าได้เรื่อย ๆ",
+      "job_id": "job-zora1798630189t036349",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "แค่ INFJ ไม่หันหลัง ENTP ก็แอบบ้าได้เรื่อย ๆ พอโดนจับได้ก็ทำเป็นคนดีทันที 😂\n#MBTI #INFJ #ENTP #ทำกับข้าว #แอบเนียน #MBTIไทย\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-entp-kitchen-dance-0da2fc77b24fe3ed.mp4",
+      "drive_video_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-entp-kitchen-dance-0da2fc77b24fe3ed.mp4",
+      "drive_cover": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-entp-kitchen-dance-2aa6f901af4f2f41.jpg",
+      "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-entp-kitchen-dance-2aa6f901af4f2f41.jpg",
+      "drive_publish_copy": "",
+      "subfolder_name": "INFJ-r0001",
       "local_release": ""
     }
   ],
