@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:37:21Z",
+  "updated_at": "2026-12-30T11:04:42Z",
   "title": "MOO TYPE 发布与数据看板",
   "shared_drive_id": "0APEwIGFXzdMWUk9PVA",
   "shared_drive_url": "https://drive.google.com/drive/folders/0APEwIGFXzdMWUk9PVA",
@@ -7,8 +7,8 @@
   "batch_folder_id": "1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "batch_folder_url": "https://drive.google.com/drive/folders/1gttIluYMAMknEcc6O9xicqrh4oYyrcF2",
   "summary": {
-    "total": 68,
-    "waiting_manual_publish": 68,
+    "total": 69,
+    "waiting_manual_publish": 69,
     "published_with_link": 0,
     "views": null,
     "likes": null,
@@ -2195,6 +2195,34 @@
       "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/infj-enfp-kham-chon-haijai-mai-than-8d22fa5e778e34e5.jpg",
       "drive_publish_copy": "",
       "subfolder_name": "INFJ-r0001",
+      "local_release": ""
+    },
+    {
+      "label": "ENTP",
+      "folder_title": "เมื่อ ENTP เต้นไม่ยั้ง แต่ INFJ นั่งยองถ่ายจริงจัง",
+      "job_id": "job-zora1798628326t522919",
+      "revision": "r0001",
+      "stage": "WAITING_MANUAL_PUBLISH",
+      "platform": "TikTok",
+      "publish_link": "",
+      "published_at": "",
+      "publish_copy": "ENTP เต้นจนตัวลอย INFJ นั่งยองถ่ายจริงจัง ทั้งคู่ยังคิดว่าตัวเองปกติดี 😂\n#MBTI #ENTP #INFJ #เต้น #ถ่ายคลิป #MBTIไทย\n",
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "updated_at": "",
+        "source": ""
+      },
+      "drive_folder": "",
+      "drive_video": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/entp-infj-abstract-dance-11466c61d94333e5.mp4",
+      "drive_video_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/entp-infj-abstract-dance-11466c61d94333e5.mp4",
+      "drive_cover": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/entp-infj-abstract-dance-cbd43a983f5d9a3c.jpg",
+      "drive_cover_download": "https://storage.googleapis.com/moo-type-final-videos-n8ntools-468408/entp-infj-abstract-dance-cbd43a983f5d9a3c.jpg",
+      "drive_publish_copy": "",
+      "subfolder_name": "ENTP-r0001",
       "local_release": ""
     }
   ],
